@@ -21,6 +21,13 @@
 
 
 
+
+!----------------------自定义放行-----------------------
+
+! 2026年12月5日 EasyPrivacy 拦截 导致无法加载视频 单独放行咪咕视频
+@@||www.miguvideo.com/mgs/*/js/fingerprint.js$script
+
+
 !----------------------全局屏蔽 主要是社交媒体-----------------------
 
 ! 精准屏蔽 Twitter 的 widgets.js 脚本 主要是推特分享框
@@ -287,26 +294,9 @@ av19.live##.sidebar-ads
 ! 基于上述规则进行拓展的规则在括号里面增加网址即可
 ! /\w+-\d+\.(?:xxavx|prp|xxnet)\d+\.com/##.streamer-container2
 
-! 2025年8月19日 https://javp1.cc 神级导航的missav分站
-! javp1.cc##.streamer-container2
-! ton45.top##.streamer-container2
 
-! 2026年3月24日 --- 针对神级导航的通用类名拦截 ---
-! ##.streamer-container2
-! 2026年10月27日 --- 【更新】针对神级导航的通用类名拦截 ---
-###ribbon-upper
 
-! 2026年9月7日 https://eporner-2026083.dgav35.com --- 针对神级导航的通用类名拦截 ---
-! 顶部gif广告
-###site-banner-top 
-! 顶部gif广告下方的合作导航链接
-###site-partners
-
-! 2026年11月1日 https://budayang-20261058.rbjpsp.com! PC端顶部gif广告
-##.tile-slot.surface-slot
-
-! 2026年11月3日 https://pornhub-2026102.dgav39.com! 手机端顶部gif广告
-##.surface-slot.tile-slot
+! 2026年12月12日  --- 【更新】针对x13.cc|28g.cc|8se.cc|98b.cc|65p.cc神级导航系列的通用类名拦截 ---
 
 ! 2026年11月16日 https://hgdj-2026114.rbjpsp.xyz 神级导航 黄果短剧的置顶gif广告版块 
 ###xsg-product-header
@@ -314,6 +304,8 @@ av19.live##.sidebar-ads
 ! 2026年11月16日 https://91crdjai-2026114.rbjpsp.xyz 神级导航 黄果短剧的播放器下方gif广告版块 
 ###xsg-player-icons
 
+! 2026年12月12日 x13.cc 神级导航系列的 首页顶部gif+播放页下方相关推荐的顶部gif
+###xsg-rec-cover-row
 
 
 
@@ -500,6 +492,9 @@ cn.myjav.tv##.show.content-overlay
 ! 放行hsck的视频计数脚本，解决视频无法播放问题，是这个规则里面的问题ru ru ua ua uz uz kz kz: RU AdList
 @@/count.php$xhr
 
+! 2026年12月7日 此规则全局通用 hsck黄色仓库播放页上方超大gif
+###read_first > .clearfix.stui-pannel
+
 
 
 
@@ -531,6 +526,15 @@ avbase.app##.mb-\[var\(--space-row\)\].p-3.bg-surface.rounded-thumb
 
 ! 2026年11月16日 aihuangdou.com 黄桃短剧广告
 ##[data-ssp-shell]
+
+! 2026年11月23日 https://huangguoai.world 黄果短剧广告
+! huangguoai.world 搜索结果页gif广告版块
+##.hg-exo-slot-list
+! huangguoai.world 作品页页gif广告版块
+##.hg-exo-slot
+
+! 2026年11月26日 https://xn--rgkmn4e9dtu-yp3ts29u1vnjf1i.monterland.net 夜社短剧 暂停广告
+金玉满堂rgkmn4e9dtu.monterland.net##.banner
 
 
 
@@ -669,8 +673,10 @@ spankbang.com##.vjs-paused-banner-ad-container
 ! ##img[title="广告赞助"][alt="广告赞助"]
 
 
-! 解决部分网站如：pornavhd.com，sexbjcam.com的播放线路问题，直接屏蔽默认线路，快速加载备用线路
+! 解决部分网站如：pornavhd.com，sexbjcam.com，pubjav.com的sw线路的播放线路问题，直接屏蔽默认线路，快速加载备用线路
 ||tiktokcdn.com^$xhr,domain=recordplay.biz|playrecord.biz
+
+
 
 ! 2026年8月6日 https://news.qq.com 腾讯新闻文章页的相关推荐，多为自媒体营销号
 news.qq.com###recommend
