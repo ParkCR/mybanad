@@ -533,6 +533,15 @@ avbase.app##.mb-\[var\(--space-row\)\].p-3.bg-surface.rounded-thumb
 ! huangguoai.world 作品页页gif广告版块
 ##.hg-exo-slot
 
+! 2026年12月16日 https://bh3762.top 笔盒gif版块
+! 播放页gif版块
+##.my-2.px-2.grid-cols-6.gap-2.grid.w-full
+! 首页gif版块
+##.mt-2.px-2.grid-cols-6.gap-2.grid.w-full
+##.h-24.overflow-hidden.relative
+
+
+
 ! 2026年11月26日 https://xn--rgkmn4e9dtu-yp3ts29u1vnjf1i.monterland.net 夜社短剧 暂停广告
 金玉满堂rgkmn4e9dtu.monterland.net##.banner
 
@@ -637,6 +646,10 @@ www.kanfantv.com##section.py-md.px-margin:nth-of-type(2)
 ##img[src*="kaiyun"]
 ##img[src*="kysports"]
 
+! 新葡京
+##a[target="_blank"] > img[alt*="新葡京"]
+
+
 ! --- 针对针对跳转域名拦截 ---
 ##a[href*="hy1365.com"]
 ! https://www.cz4k.com/ 来自厂长资源首页轮播
@@ -688,4 +701,5 @@ news.qq.com##.qqcom-jxvideo
 news.qq.com##.PSzsvQrYB231yukTo2eK
 news.qq.com##.qAQJm2VqRz__nGlGj2cg
 news.qq.com##.channel-right-sticky
+
 
