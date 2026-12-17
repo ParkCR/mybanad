@@ -524,26 +524,6 @@ avbase.app##.mb-\[var\(--space-section\)\].p-3.bg-surface.rounded-thumb
 ! 分类页顶部栏广告 
 avbase.app##.mb-\[var\(--space-row\)\].p-3.bg-surface.rounded-thumb
 
-! 2026年11月16日 aihuangdou.com 黄桃短剧广告
-##[data-ssp-shell]
-
-! 2026年11月23日 https://huangguoai.world 黄果短剧广告
-! huangguoai.world 搜索结果页gif广告版块
-##.hg-exo-slot-list
-! huangguoai.world 作品页页gif广告版块
-##.hg-exo-slot
-
-! 2026年12月16日 https://bh3762.top 笔盒gif版块
-! 播放页gif版块
-##.my-2.px-2.grid-cols-6.gap-2.grid.w-full
-! 首页gif版块
-##.mt-2.px-2.grid-cols-6.gap-2.grid.w-full
-##.h-24.overflow-hidden.relative
-
-
-
-! 2026年11月26日 https://xn--rgkmn4e9dtu-yp3ts29u1vnjf1i.monterland.net 夜社短剧 暂停广告
-金玉满堂rgkmn4e9dtu.monterland.net##.banner
 
 
 
@@ -671,6 +651,20 @@ www.doubao.com##.justify-center.w-full.min-h-150.flex
 w36895-260628.zhibo988.com##div.el-overlay:nth-of-type(4)
 
 
+!----------------------腾讯新闻-----------------------
+
+! 2026年8月6日 https://news.qq.com 腾讯新闻文章页的相关推荐，多为自媒体营销号
+news.qq.com###recommend
+
+! 2026年8月6日 https://news.qq.com 腾讯新闻文章页的精选视频，自动播放影响观感
+news.qq.com##.qqcom-jxvideo
+
+! 2026年8月12日 https://news.qq.com 腾讯新闻首页右侧的热门应用推荐，下载客户端提示，客户端下载按钮
+news.qq.com##.PSzsvQrYB231yukTo2eK
+news.qq.com##.qAQJm2VqRz__nGlGj2cg
+news.qq.com##.channel-right-sticky
+
+
 
 
 
@@ -691,15 +685,82 @@ spankbang.com##.vjs-paused-banner-ad-container
 
 
 
-! 2026年8月6日 https://news.qq.com 腾讯新闻文章页的相关推荐，多为自媒体营销号
-news.qq.com###recommend
-
-! 2026年8月6日 https://news.qq.com 腾讯新闻文章页的精选视频，自动播放影响观感
-news.qq.com##.qqcom-jxvideo
-
-! 2026年8月12日 https://news.qq.com 腾讯新闻首页右侧的热门应用推荐，下载客户端提示，客户端下载按钮
-news.qq.com##.PSzsvQrYB231yukTo2eK
-news.qq.com##.qAQJm2VqRz__nGlGj2cg
-news.qq.com##.channel-right-sticky
 
 
+
+!----------------------黑料吃瓜-----------------------
+
+! 2026年11月16日 aihuangdou.com 黄桃短剧广告
+##[data-ssp-shell]
+
+! 2026年11月23日 https://huangguoai.world 黄果短剧广告
+! huangguoai.world 搜索结果页gif广告版块
+##.hg-exo-slot-list
+! huangguoai.world 作品页页gif广告版块
+##.hg-exo-slot
+
+
+! 2026年11月26日 https://xn--rgkmn4e9dtu-yp3ts29u1vnjf1i.monterland.net 夜社短剧 暂停广告
+金玉满堂rgkmn4e9dtu.monterland.net##.banner
+
+
+!---------笔盒---------
+! 2026年12月16日 https://bh3762.top 笔盒gif版块
+! 播放页gif版块
+##.my-2.px-2.grid-cols-6.gap-2.grid.w-full
+! 首页gif版块
+##.mt-2.px-2.grid-cols-6.gap-2.grid.w-full
+##.h-24.overflow-hidden.relative
+
+
+!---------91porna---------
+! 2026年12月17日 https://91porna.tv 91porna弹窗+锁屏窗口
+##.in.ssp-overlay-popup.ad-dialog.dx-modal.modal
+##.in.modal-backdrop
+! 2026年12月17日 https://91porna.tv 91porna首页gif板块
+##.mb-3.text-mini
+! 2026年12月17日 https://91porna.io 91porna播放页顶部gif板块
+##.index-content > .ssp-layout
+! 2026年12月17日 https://91porna.io 91porna播放页尾部gif板块
+##.detail-comments > .ssp-layout
+
+
+!---------黑料不打烊---------
+! 2026年12月17日 https://cast.bdeakeap.cc  黑料不打烊 播放页顶部gif板块
+##.article-top-ssp
+
+! 2026年12月17日 https://cast.bdeakeap.cc 黑料不打烊 播放页顶部gif板块下方的APP应用推荐
+##.post > div.post-content > div
+
+
+
+!---------SSP广告系统---------
+! SSP 初始容器/等待壳
+##[data-ssp-top-wait-anchor]
+##[data-ssp-top-wait]
+##[data-ssp-slot-id]
+##[data-ssp-render-root]
+##[data-ssp-banner-list]
+##[data-ssp-banner-item]
+##[data-ssp-media-wrap]
+##.ssp-layout
+
+! banner 槽更精确
+##[data-ssp-slot-id][data-ssp-format="banner"]
+
+! ssp-layout 类名补充，最好带 :has
+##[class*="ssp-layout"]:has([data-ssp-slot-id], [data-ssp-banner-item], a[data-event="ad_click"])
+
+! 广告链接属性
+##a[data-event="ad_click"]
+##a[data-ad_id]
+##a[data-ad_slot_key]
+##a[data-ad_slot_name]
+##a[data-ad_type="banner"]
+##a.tjtagmanager[data-ad_id]
+##a[rel~="sponsored"]
+
+! 广告图片属性
+##[data-ssp-banner-item] img
+##img[data-ssp-item-src]
+##a[data-event="ad_click"] img[z-image-loader-url]
