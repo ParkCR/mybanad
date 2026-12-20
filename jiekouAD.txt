@@ -730,7 +730,7 @@ spankbang.com##.vjs-paused-banner-ad-container
 ##.article-top-ssp
 
 ! 2026年12月17日 https://cast.bdeakeap.cc 黑料不打烊 播放页顶部gif板块下方的APP应用推荐
-##.post > div.post-content > div
+! ##.post > div.post-content > div
 
 
 
@@ -764,3 +764,4 @@ spankbang.com##.vjs-paused-banner-ad-container
 ##[data-ssp-banner-item] img
 ##img[data-ssp-item-src]
 ##a[data-event="ad_click"] img[z-image-loader-url]
+
