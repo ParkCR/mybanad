@@ -2,7 +2,7 @@
 #Homepage: https://github.com/damengzhu/banad
 #by: ParkCR
 #Total Count: 12
-#Update Time: 2026-12-17 22:11:26（北京时间）
+#Update Time: 2026-12-20 17:22:33（北京时间）
 DOMAIN-SUFFIX,021huaying.com
 DOMAIN-SUFFIX,5rfh44h5.cc
 DOMAIN-SUFFIX,aliyun.png-0329.ccjjdwt.com
