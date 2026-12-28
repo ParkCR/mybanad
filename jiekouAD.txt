@@ -307,6 +307,13 @@ av19.live##.sidebar-ads
 ! 2026年12月12日 x13.cc 神级导航系列的 首页顶部gif+播放页下方相关推荐的顶部gif
 ###xsg-rec-cover-row
 
+! 2026年12月28日 x13.cc 神级导航系列的 首页内容中间推荐横幅广告gif
+##aside[id^="xsg-interleaved-banner-"]
+
+! 2026年12月28日 x13.cc 神级导航系列的 首页尾部推荐横幅广告gif
+##div[id^="xsg-rec-cover-row-"]
+
+
 
 
 ! 2025年8月2日 神级导航的广告导航栏图片域名
@@ -764,4 +771,14 @@ spankbang.com##.vjs-paused-banner-ad-container
 ##[data-ssp-banner-item] img
 ##img[data-ssp-item-src]
 ##a[data-event="ad_click"] img[z-image-loader-url]
+
+! 2026年12月28日 https://hs-2026121.x13731.xyz
+! hs-2026121.x13731.xyz###xsg-rec-cover-row-2
+! hs-2026121.x13731.xyz##.xsg-interleaved-banner--in-grid.xsg-interleaved-banner
+
+! 2026年12月28日 https://p12442-2026125.x13284.xyz
+! p12442-2026125.x13284.xyz###xsg-interleaved-banner-1
+! p12442-2026125.x13284.xyz###xsg-rec-cover-row-2
+! p12442-2026125.x13284.xyz###xsg-rec-cover-row-3
+! p12442-2026125.x13284.xyz###xsg-interleaved-banner-2
 
